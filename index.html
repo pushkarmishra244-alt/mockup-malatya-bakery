@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Malatya Bakery — Concept Mockup</title>
+<meta name="description" content="Concept homepage mockup for Malatya Bakery, Ramjaipal Nagar, Rupaspur (RPS More), Patna.">
+<style>
+:root{--cream:#fdf7ee;--paper:#fffdf8;--cocoa:#4a2e22;--terra:#c4622d;--terra2:#a34e20;--pist:#7a8b4f;--rose:#e8b4a0;--ink:#3d2b23;--muted:#8a7466;--line:#f0e2d2;--green:#25d366}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65}
+h1,h2,h3,.serif{font-family:Georgia,"Times New Roman",serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.banner{background:var(--cocoa);color:#f7e8d8;text-align:center;font-size:.82rem;font-weight:600;padding:9px 16px}
+nav{position:sticky;top:0;z-index:20;background:rgba(253,247,238,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:15px 0;flex-wrap:wrap}
+.logo{font-family:Georgia,serif;font-size:1.7rem;font-weight:700;color:var(--cocoa)}
+.logo span{color:var(--terra);font-style:italic}
+.logo small{display:block;font-family:"Segoe UI",sans-serif;font-size:.6rem;letter-spacing:.42em;text-transform:uppercase;color:var(--muted)}
+.links{display:flex;gap:24px;font-size:.93rem;color:var(--muted);flex-wrap:wrap}
+.links a:hover{color:var(--terra)}
+.btn{display:inline-block;padding:13px 27px;border-radius:99px;font-weight:700;font-size:.95rem;transition:.2s;border:1px solid transparent;cursor:pointer}
+.btn-terra{background:var(--terra);color:#fff}
+.btn-terra:hover{background:var(--terra2)}
+.btn-ghost{border-color:#e2cdb4;color:var(--cocoa);background:transparent}
+.btn-ghost:hover{border-color:var(--terra);color:var(--terra)}
+.btn-wa{background:var(--green);color:#06280f}
+.hero{padding:80px 0 66px;text-align:center;background:radial-gradient(760px 380px at 50% -8%,rgba(232,180,160,.5),transparent 65%),radial-gradient(600px 340px at 90% 110%,rgba(122,139,79,.18),transparent 60%)}
+.eyebrow{color:var(--terra);letter-spacing:.35em;text-transform:uppercase;font-size:.72rem;font-weight:700;margin-bottom:16px}
+h1{font-size:clamp(2.5rem,6vw,4.1rem);line-height:1.1;color:var(--cocoa);font-weight:700}
+h1 em{color:var(--terra)}
+.hero p.lead{color:var(--muted);font-size:1.13rem;max-width:620px;margin:20px auto 30px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:14px;margin-top:52px;text-align:left}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px}
+.stat b{display:block;font-size:1.45rem;color:var(--terra);font-family:Georgia,serif}
+.stat span{color:var(--muted);font-size:.86rem}
+section{padding:72px 0}
+.sec-head{max-width:660px;margin:0 auto 42px;text-align:center}
+.sec-head h2{font-size:clamp(1.9rem,4vw,2.6rem);color:var(--cocoa);line-height:1.15}
+.sec-head p{color:var(--muted);margin-top:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:30px;transition:.2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(74,46,34,.09)}
+.card .icon{font-size:2.1rem;margin-bottom:14px}
+.card h3{font-size:1.25rem;color:var(--cocoa);margin-bottom:8px}
+.card p{color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--terra);border:1px solid #ecc9ae;border-radius:99px;padding:3px 10px;margin-bottom:14px;font-weight:700}
+.price{font-family:Georgia,serif;font-size:1.35rem;color:var(--terra);margin-top:14px}
+.price small{font-size:.78rem;color:var(--muted);font-family:"Segoe UI",sans-serif}
+.alt{background:#f9efe0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:step}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:28px}
+.step::before{counter-increment:step;content:counter(step);display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;background:var(--terra);color:#fff;font-family:Georgia,serif;font-size:1.2rem;font-weight:700;margin-bottom:16px}
+.step h3{color:var(--cocoa);font-size:1.15rem;margin-bottom:6px}
+.step p{color:var(--muted);font-size:.94rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+@media(max-width:820px){.split{grid-template-columns:1fr}}
+form{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:32px;box-shadow:0 16px 36px rgba(74,46,34,.08)}
+form h3{font-size:1.4rem;color:var(--cocoa);margin-bottom:6px}
+form .note{color:var(--muted);font-size:.88rem;margin-bottom:8px}
+label{display:block;font-size:.85rem;font-weight:600;margin:14px 0 6px;color:var(--cocoa)}
+input,select,textarea{width:100%;background:var(--cream);border:1px solid var(--line);border-radius:10px;color:var(--ink);padding:12px 14px;font:inherit;font-size:.95rem}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--terra);border-color:transparent}
+form .btn{width:100%;margin-top:22px;text-align:center}
+.form-msg{display:none;margin-top:14px;background:#e9f9ee;border:1px solid #b6e6c4;color:#1c6b34;border-radius:10px;padding:12px 14px;font-size:.9rem}
+ul.tick{list-style:none;margin-top:18px}
+ul.tick li{padding:7px 0 7px 28px;position:relative;color:var(--muted)}
+ul.tick li::before{content:"🎂";position:absolute;left:0;font-size:.9rem}
+footer{background:var(--cocoa);color:#e9d5c3;padding:46px 0 34px;font-size:.9rem}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.foot .banner-note{width:100%;border-top:1px dashed rgba(233,213,195,.35);padding-top:18px;margin-top:8px;font-size:.85rem}
+</style>
+</head>
+<body>
+<div class="banner">Concept mockup by Pushkar Mishra, Patna — not the official website. Sample content for illustration.</div>
+<nav><div class="wrap nav">
+  <a class="logo" href="#">Malatya <span>Bakery</span><small>RPS More · Patna</small></a>
+  <div class="links"><a href="#cakes">Cakes</a><a href="#order">How to Order</a><a href="#enquire">Custom Cake</a></div>
+  <a class="btn btn-terra" href="#enquire">Order a Cake</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <p class="eyebrow">Custom Cakes · Baked Fresh in Patna</p>
+  <h1>Custom cakes for<br>every <em>celebration.</em></h1>
+  <p class="lead">Birthday, wedding or a theme straight out of your imagination — Malatya Bakery at RPS More designs cakes around your day, not the other way round.</p>
+  <div class="cta-row">
+    <a class="btn btn-wa" href="#enquire">WhatsApp Order (concept)</a>
+    <a class="btn btn-ghost" href="#cakes">Browse Cake Ideas</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>4.2 ★</b><span>357 customer ratings</span></div>
+    <div class="stat"><b>27.5K</b><span>followers on verified Instagram</span></div>
+    <div class="stat"><b>Custom</b><span>theme &amp; designer cakes</span></div>
+    <div class="stat"><b>RPS More</b><span>Ramjaipal Nagar, Rupaspur, Patna</span></div>
+  </div>
+</div></header>
+
+<section id="cakes"><div class="wrap">
+  <div class="sec-head"><p class="eyebrow">Sample categories</p><h2>Cakes for every occasion</h2><p>Sample categories for this concept — the live site would show the bakery's real designs, flavours and price list.</p></div>
+  <div class="grid">
+    <div class="card"><span class="tag">Sample</span><div class="icon">🎂</div><h3>Birthday Cakes</h3><p>From first birthdays to fiftieths — flavours, colours and messages made personal.</p><p class="price">from ₹499 <small>sample price</small></p></div>
+    <div class="card"><span class="tag">Sample</span><div class="icon">💍</div><h3>Wedding Cakes</h3><p>Multi-tier centrepieces designed with the couple, finished to match the celebration.</p><p class="price">from ₹2,999 <small>sample price</small></p></div>
+    <div class="card"><span class="tag">Sample</span><div class="icon">🦸</div><h3>Theme Cakes</h3><p>Superheroes, cartoons, hobbies, professions — bring a reference, get a cake.</p><p class="price">from ₹899 <small>sample price</small></p></div>
+    <div class="card"><span class="tag">Sample</span><div class="icon">🌿</div><h3>Eggless Cakes</h3><p>Full eggless range across popular flavours, so everyone at the table can join in.</p><p class="price">from ₹549 <small>sample price</small></p></div>
+  </div>
+</div></section>
+
+<section id="order" class="alt"><div class="wrap">
+  <div class="sec-head"><p class="eyebrow">How to order</p><h2>Three easy steps</h2><p>Sample ordering flow for this concept website.</p></div>
+  <div class="steps">
+    <div class="step"><h3>Share your idea</h3><p>Send a reference photo or describe the theme, flavour and size on WhatsApp.</p></div>
+    <div class="step"><h3>Confirm the design</h3><p>The bakery confirms design, price and pickup time before baking begins.</p></div>
+    <div class="step"><h3>Pick up &amp; celebrate</h3><p>Collect your cake fresh from the RPS More store, ready for the celebration.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap split">
+  <div>
+    <p class="eyebrow">Custom cake enquiry</p>
+    <h2 style="font-size:clamp(1.9rem,4vw,2.6rem);color:var(--cocoa);line-height:1.15">Tell us about<br>your celebration</h2>
+    <ul class="tick">
+      <li>Custom and theme cakes made to order</li>
+      <li>Followed by 27.5K people on verified Instagram</li>
+      <li>Rated 4.2 ★ across 357 customer ratings</li>
+      <li>Easy pickup at Ramjaipal Nagar, Rupaspur (RPS More)</li>
+    </ul>
+  </div>
+  <form id="enquire" onsubmit="return conceptSubmit(event)">
+    <h3>Custom cake enquiry</h3>
+    <p class="note">Concept form — not functional yet. On the live site this would open WhatsApp with your cake details pre-filled.</p>
+    <label for="n">Your name</label><input id="n" placeholder="e.g. Priya Sharma" required>
+    <label for="o">Occasion</label>
+    <select id="o"><option>Birthday</option><option>Wedding / engagement</option><option>Anniversary</option><option>Theme cake</option><option>Other celebration</option></select>
+    <label for="d">Celebration date</label><input id="d" type="date">
+    <label for="m">Cake details</label><textarea id="m" rows="3" placeholder="Flavour, size, theme, message on cake…"></textarea>
+    <button class="btn btn-wa" type="submit">Send on WhatsApp (concept)</button>
+    <div class="form-msg" id="msg">This is a concept form, so nothing was sent. On the real website, this button would open WhatsApp.</div>
+  </form>
+</div></section>
+
+<footer><div class="wrap foot">
+  <div><strong style="color:#fff">Malatya Bakery</strong><br>Ramjaipal Nagar, Rupaspur (RPS More), Patna</div>
+  <div>Custom Cakes · Theme Cakes · Eggless Range</div>
+  <p class="banner-note">Concept mockup by Pushkar Mishra, Patna — not the official website. Sample content for illustration.</p>
+</div></footer>
+<script>
+function conceptSubmit(e){e.preventDefault();document.getElementById('msg').style.display='block';return false;}
+</script>
+</body>
+</html>
